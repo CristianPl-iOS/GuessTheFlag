@@ -55,10 +55,7 @@ struct ContentView: View {
                         Button {
                             flagTapped(number)
                         } label: {
-                            Image(countries[number])
-                            //                            .foregroundStyle(.white)
-                                .clipShape(.capsule)
-                                .shadow(radius: 8)
+                            FlagImage(imageName: countries[number])
                         }
                         
                     }// End Foreach
